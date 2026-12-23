@@ -65,6 +65,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Nav />
         <main className="flex-1">{children}</main>
         <Footer />
+        {/* the strip that links all public sites; one file for every site, in PeterPonyu.github.io */}
+        <script src="/assets/chain/chain.js" defer />
       </body>
     </html>
   );

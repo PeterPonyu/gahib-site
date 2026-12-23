@@ -54,12 +54,22 @@ const relatedLinks: RelatedLink[] = [
   {
     name: 'iAODE Pages',
     href: 'https://peterponyu.github.io/iAODE/',
-    detail: 'Single-cell dataset browser and project pages.',
+    detail: 'Dataset browser and simulated trajectories with known continuity.',
   },
   {
     name: 'scCCVGBen',
     href: 'https://peterponyu.github.io/scccvgben-next/',
     detail: 'Related single-cell benchmark explorer.',
+  },
+  {
+    name: 'MCCVAE portal',
+    href: 'https://peterponyu.github.io/MCCVAE/',
+    detail: 'Data sets, metrics and baseline models of the MCCVAE benchmark.',
+  },
+  {
+    name: 'Index of all public sites',
+    href: 'https://peterponyu.github.io/resources/',
+    detail: 'Finds every page of a data set, a metric or a method.',
   },
   {
     name: 'LiVAE',
