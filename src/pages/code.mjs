@@ -40,7 +40,7 @@ export default {
 <div class="f-two run"><div class="f-text"><h1>Paper and code</h1>
 <p class="f-lead">GAHIB is a Python package built on PyTorch. It reads an AnnData object with raw counts.</p>
 ${install()}
-<p>Python 3.9 or later. PyTorch stays below 2.16, because PyTorch Geometric does not work with it yet. The addition <code>[all]</code> brings the graph encoders, scanpy and helpers for plots and for scVI. With a graph encoder the model itself normalises the counts, picks variable genes and builds the neighbour graph.</p>
+<p>Python 3.9 or later. The addition <code>[all]</code> brings the graph encoders, scanpy and helpers for plots and for scVI. With a graph encoder the model itself normalises the counts, picks variable genes and builds the neighbour graph.</p>
 <p><a href="${REPOSITORY}">Code on GitHub</a>, <a href="${PACKAGE}">package on PyPI</a>, <a href="https://doi.org/10.5281/zenodo.24268692">archive on Zenodo</a></p></div>
 <div><h2>Train the model of the article</h2>${codeBlock(EXAMPLE, 'Python', 'the example')}</div></div>
 </div>

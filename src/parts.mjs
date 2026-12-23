@@ -7,7 +7,7 @@ export const codeBlock = (text, name, what = 'the code', cls = '') => `<div clas
 /** One line that is copied as it stands. */
 export const codeLine = (text, what) => `<div class="codebox is-line"><pre class="f-code" tabindex="0"><code>${esc(text)}</code></pre>${copy(what)}</div>`;
 export const textBlock = (text, name, what) => `<div class="codebox is-text"><div class="code-h"><span>${name}</span>${copy(what)}</div><pre class="f-code">${text}</pre></div>`;
-export const install = () => codeLine('pip install "gahib[all]" "torch<2.16"', 'the install command');
+export const install = () => codeLine('pip install "gahib[all]"', 'the install command');
 
 export const EXAMPLE = `
 import scanpy as sc
