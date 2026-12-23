@@ -2,6 +2,6 @@
 
 Corrections and suggestions are welcome as issues or pull requests.
 
-- Pages are MDX or TSX files under `app/<name>/`; add new pages to `src/components/Nav.tsx`.
-- Figures go to `public/figures/` and are listed in `content/PUBLISH.json`.
-- Run `pnpm run check:figures && pnpm run check:mdx-refs && pnpm build` before opening a pull request.
+- The pages are in `src/pages/`, one file each; a new page is added in `src/pages/index.mjs`.
+- Values of the article are in `data/article.json`. Please name the table or section when you change one.
+- Run `npm run build && npm run check` before you open a pull request.

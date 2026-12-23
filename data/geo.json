@@ -1,0 +1,215 @@
+{
+ "source": "NCBI Gene Expression Omnibus, records read on 2026-12-23",
+ "series": {
+  "GSE98638": {
+   "title": "Landscape of infiltrating T cells in liver cancer revealed by single-cell sequencing",
+   "species": "Human",
+   "pubmed": ["28622514"]
+  },
+  "GSE115571": {
+   "title": "Single-cell transcriptomics reveals distinct microglia signatures under inflammation",
+   "species": "Mouse",
+   "pubmed": ["30206190", "39014482"]
+  },
+  "GSE117988": {
+   "title": "scRNAseq reveals mechanisms of Merkel cell carcinoma acquired immunotherapy resistance [1]",
+   "species": "Human",
+   "pubmed": ["30250229"]
+  },
+  "GSE120446": {
+   "title": "Human Bone Marrow Assessment by Single Cell RNA Sequencing, Mass Cytometry and Flow Cytometry",
+   "species": "Human",
+   "pubmed": ["30518681"]
+  },
+  "GSE120505": {
+   "title": "Single-cell RNA seq of aging peripheral blood",
+   "species": "Mouse",
+   "pubmed": ["36622281"]
+  },
+  "GSE123813": {
+   "title": "Clonal replacement of tumor-specific T cells following PD-1 blockade [single cells]",
+   "species": "Human",
+   "pubmed": ["31359002"]
+  },
+  "GSE123902": {
+   "title": "The single cell transcriptional landscape of human lung adenocarcinoma (primary tumours and metastases)",
+   "species": "Human",
+   "pubmed": ["32042191"]
+  },
+  "GSE124310": {
+   "title": "Single-cell RNA sequencing reveals compromised immune microenvironment in precursor stages of multiple myeloma",
+   "species": "Human",
+   "pubmed": ["33409501"]
+  },
+  "GSE130148": {
+   "title": "Single cell RNA sequencing analysis of fresh resected human lung tissue",
+   "species": "Human",
+   "pubmed": ["31209336"]
+  },
+  "GSE132509": {
+   "title": "Single-cell analysis of childhood leukemia reveals a link between developmental states and ribosomal protein expression as a source of intra-individual heterogeneity",
+   "species": "Human",
+   "pubmed": ["32415257"]
+  },
+  "GSE138709": {
+   "title": "Dissecting the transcriptomic landscape of the human intrahepatic cholangiocarcinoma by single cell RNA-sequencing",
+   "species": "Human",
+   "pubmed": []
+  },
+  "GSE142653": {
+   "title": "Single-cell Transcriptomics Reveals the Divergent Developmental Lineage Trajectories during Human Pituitary Development",
+   "species": "Human",
+   "pubmed": ["33077725", "36754052"]
+  },
+  "GSE143423": {
+   "title": "Single-Cell Map of Diverse Immune Phenotypes in the Metastatic Brain Tumor Microenvironment of Non Small Cell Lung Cancer and triple negative breast cancer",
+   "species": "Human",
+   "pubmed": ["39311908"]
+  },
+  "GSE144024": {
+   "title": "Decoding Human Megakaryocyte Development",
+   "species": "Human",
+   "pubmed": ["33340451"]
+  },
+  "GSE145929": {
+   "title": "Single-cell RNA-sequencing of adult mouse lower urinary tracts",
+   "species": "Mouse",
+   "pubmed": ["32497356"]
+  },
+  "GSE148215": {
+   "title": "Characterization and generation of human definitive multipotent hematopoietic stem/progenitor cells",
+   "species": "Human",
+   "pubmed": ["33298886"]
+  },
+  "GSE148218": {
+   "title": "Single cell characterization of arrested B-lymphoid differentiation and leukemic cell states in ETV6-RUNX1-positive pediatric leukemia",
+   "species": "Human",
+   "pubmed": ["33218352"]
+  },
+  "GSE149655": {
+   "title": "Single cell RNAseq of human early stage lung adenocarcinoma with activating somatic KRAS mutations and associated normal lung tissues reveals alterations of key gene expression in alveolar type II pneumocytes",
+   "species": "Human",
+   "pubmed": ["32891189"]
+  },
+  "GSE155109": {
+   "title": "Single cell atlas identifies lipid-processing and immunomodulatory endothelial cells in healthy and malignant breast",
+   "species": "Human",
+   "pubmed": ["36127427"]
+  },
+  "GSE163558": {
+   "title": "Transcriptional heterogeneity in primary and metastatic gastric cancer revealed using single-cell RNA sequencing",
+   "species": "Human",
+   "pubmed": ["35184420"]
+  },
+  "GSE165784": {
+   "title": "Single-cell RNA-sequencing reveals the heterogeneity of microglia in fibrous membrane derived from proliferative diabetic retinopathy and proliferative vitreoretinopathy",
+   "species": "Human",
+   "pubmed": ["35061025"]
+  },
+  "GSE165844": {
+   "title": "External signals regulate continuous transcriptional states in hematopoietic stem cells",
+   "species": "Mouse",
+   "pubmed": ["34939923"]
+  },
+  "GSE167597": {
+   "title": "Single nucleus RNA-sequencing defines unexpected diversity of cholinergic neuron types in the adult mouse spinal cord",
+   "species": "Mouse",
+   "pubmed": ["37559423"]
+  },
+  "GSE168181": {
+   "title": "Single-cell sequencing reveals cancer cell heterogeneity in a murine breast cancer lymph node metastasis model",
+   "species": "Mouse",
+   "pubmed": ["37341991"]
+  },
+  "GSE183904": {
+   "title": "Single-cell atlas of lineage states, tumor microenvironment and subtype specific expression programs in gastric cancer",
+   "species": "Human",
+   "pubmed": ["34642171"]
+  },
+  "GSE189070": {
+   "title": "Heterogeneity analysis of astrocytes following spinal cord injury at single-cell resolution",
+   "species": "Mouse",
+   "pubmed": ["35816276"]
+  },
+  "GSE189357": {
+   "title": "Spatiotemporal transcriptional atlas of lung adenocarcinoma from adenocarcinoma in situ to invasive carcinoma [scRNA-seq]",
+   "species": "Human",
+   "pubmed": ["36434043"]
+  },
+  "GSE192857": {
+   "title": "Gene expression analysis of hESCs undergoing neuronal differentiation [scRNA-seq]",
+   "species": "Human",
+   "pubmed": ["36304110", "37731623"]
+  },
+  "GSE213740": {
+   "title": "Single-Cell RNA-Seq Analysis Reveals Macrophage Involved in Pathogenesis of Human sporadic type A aortic dissection",
+   "species": "Human",
+   "pubmed": ["36830768"]
+  },
+  "GSE222002": {
+   "title": "Targeting tumor cells toward the antigenic specificity of bystander T cells in tumor microenvironment potentiates cancer immunotherapy",
+   "species": "Mouse",
+   "pubmed": ["38609488"]
+  },
+  "GSE222369": {
+   "title": "Nicotinamide enhances natural killer cell function and yields remissions in patients with non-Hodgkin lymphoma",
+   "species": "Human",
+   "pubmed": ["37467318"]
+  },
+  "GSE225600": {
+   "title": "Single-cell profiling and spatial transcriptome of primary tumors and paired metastatic lymph nodes in breast cancer patients",
+   "species": "Human",
+   "pubmed": ["36594618"]
+  },
+  "GSE225857": {
+   "title": "Single-cell and spatial transcriptome analysis reveals the cellular heterogeneity of liver metastatic colorectal cancer",
+   "species": "Human",
+   "pubmed": ["37327339"]
+  },
+  "GSE226131": {
+   "title": "Single-cell RNA sequencing of hematopoietic stem and progenitor cells from young and aged mice",
+   "species": "Mouse",
+   "pubmed": ["37069150"]
+  },
+  "GSE226824": {
+   "title": "Time series single-cell RNA sequencing of murine hematopoetic stem and progenitors (HSPCs) following in vivo IFNα treatment",
+   "species": "Mouse",
+   "pubmed": ["38110222"]
+  },
+  "GSE228499": {
+   "title": "Single cell RNA sequencing of primary breast cancer",
+   "species": "Human",
+   "pubmed": ["38892065"]
+  },
+  "GSE235787": {
+   "title": "Single-cell network pharmacology predicts total therapies targeting multiple developmental clones in B-cell acute lymphoblastic leukemia",
+   "species": "Human",
+   "pubmed": ["38593781"]
+  },
+  "GSE247719": {
+   "title": "A Panoramic View of Cell Population Dynamics in Mammalian Aging",
+   "species": "Mouse",
+   "pubmed": ["39607904"]
+  },
+  "GSE253355": {
+   "title": "Mapping the Cellular Biogeography of Human Bone Marrow Niches Using Single-Cell Transcriptomics",
+   "species": "Human",
+   "pubmed": ["38714197"]
+  },
+  "GSE262288": {
+   "title": "Single-Cell RNA Sequencing Identifies Molecular Biomarkers Predicting Response to CDK4/6 Inhibition in Metastatic HR+/HER2- Breast Cancer",
+   "species": "Human",
+   "pubmed": ["39955556"]
+  },
+  "GSE275119": {
+   "title": "Decoding SFRP2hi Fibroblast Progenitors in Sustaining Tooth Growth in Humans and Mice at Single-Cell Resolution",
+   "species": "Mouse",
+   "pubmed": ["39920788", "42414546"]
+  },
+  "GSE283205": {
+   "title": "Multiomic analysis uncovers a continuous spectrum of differentiation and Wnt-MDK-driven immune evasion in hepatoblastoma [snRNA-seq]",
+   "species": "Human",
+   "pubmed": ["39900120"]
+  }
+ }
+}

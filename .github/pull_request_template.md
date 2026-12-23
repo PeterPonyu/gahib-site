@@ -4,5 +4,5 @@
 
 ## Checks
 
-- [ ] New figures are listed in `content/PUBLISH.json`
-- [ ] `pnpm run check:figures`, `pnpm run check:mdx-refs` and `pnpm build` pass
+- [ ] `npm run build && npm run check` pass
+- [ ] New or changed values are in `data/article.json`, with their table or section
