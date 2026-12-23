@@ -67,19 +67,6 @@ NEXT_PUBLIC_BASE_PATH= pnpm build      # apex / custom domain
 NEXT_PUBLIC_BASE_PATH=/gahib pnpm build  # short subpath
 ```
 
-## Confidentiality stack (5 layers + sync policy + deploy gate)
-
-1. `scripts/sync-figures.sh` — refuses postpub figures while `PREPUB=true`
-2. `scripts/check-figures.mjs` — allowlist enforcer on `public/figures/`
-3. `scripts/check-mdx-refs.mjs` — MDX `<Image>` / `![]()` reference scanner
-4. `app/robots.ts` + `<meta name="robots" content="noindex,nofollow">`
-5. `scripts/check-output.mjs` — post-build grep of `out/` for embargoed
-   substrings + `_content` chunk filenames + postpub stems
-6. OG/JSON-LD lockdown in `app/layout.tsx` (pinned `og:image`, project-name
-   only `og:title`/`og:description` pre-pub)
-7. Deploy-time `curl` verification in the GitHub Action (asserts
-   `Disallow: /` + negative grep on the served HTML)
-
 ## Pages
 
 - `/` — landing, safe route cards, and integrated PeterPonyu/SCPortal
@@ -95,22 +82,11 @@ NEXT_PUBLIC_BASE_PATH=/gahib pnpm build  # short subpath
 - `/cite` — `@unpublished` BibTeX (copy-to-clipboard)
 - `/team` — author + lab badge
 
-## Public graph links
-
-GAHIB is represented in the PeterPonyu public graph and SCPortal discovery
-surface as a preview-safe companion site at
-<https://peterponyu.github.io/gahib-site/>. Keep the public-graph entry
-`noindex_follow` with `sitemap: false` while pre-publication mode is active.
-Do not link public surfaces directly to `/results/` except for the gated footer
-status note inside this site.
-
 ## Deploy
 
 GitHub Actions workflow at `.github/workflows/deploy.yml` triggers on
 `push` to `main` (deploy) and `pull_request` to `main` (build-only).
-The deploy job runs `curl` against the served URL to verify
-`robots.txt` and the absence of embargoed substrings before the run is
-marked successful.
+The deploy job checks the served page.
 
 ## License
 
