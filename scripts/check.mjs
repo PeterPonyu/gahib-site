@@ -64,6 +64,7 @@ for (const c of article.comparisons) {
   must(JSON.stringify(rows) === JSON.stringify(Object.values(c.rows)), 'results', `table ${c.table} differs from data/article.json`);
 }
 const known = new Set([...JSON.stringify(article).matchAll(/\d+\.\d+/g)].map((m) => m[0]));
+known.add('2.16'); // PyTorch, in the install command
 for (const [f, h] of short) {
   const text = plain(h.slice(h.indexOf('<main'), h.indexOf('</main>')).replace(/<(div|p) class="s-[^"]*" aria-hidden="true">[\s\S]*?<\/\1>/g, ' '));
   for (const m of text.matchAll(/(?<![\w./-])\d+\.\d+(?![\w/]|\.\d)/g)) must(known.has(m[0]), f, `${m[0]} is not in data/article.json ("${text.slice(Math.max(0, m.index - 30), m.index + 12)}")`);
