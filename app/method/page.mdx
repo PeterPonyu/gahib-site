@@ -1,5 +1,5 @@
 import { FigureCard } from '@/components/FigureCard';
-import { EmbargoNote, NextSteps, PageBody, PageHeader, SectionHeader } from '@/components/PageScaffold';
+import { NextSteps, PageBody, PageHeader, SectionHeader } from '@/components/PageScaffold';
 
 <PageHeader
   eyebrow="Architecture"
@@ -12,9 +12,6 @@ import { EmbargoNote, NextSteps, PageBody, PageHeader, SectionHeader } from '@/c
 >
   <div className="space-y-3 text-sm text-slate-700">
     <p><strong className="text-slate-950">Encoder options:</strong> MLP, Transformer, GAT, GCN, GraphSAGE, ChebConv, TAG, GraphTransformer, ARMA.</p>
-    <EmbargoNote>
-      Detailed benchmark figures remain gated; architecture and objective details are safe preview content.
-    </EmbargoNote>
   </div>
 </PageHeader>
 
@@ -131,9 +128,8 @@ $$
   </section>
 
   <div className="my-6 rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-700">
-    Detailed quantitative comparisons against baselines, ablations, and
-    interpretability analyses appear in the manuscript and will be published
-    on this site upon journal acceptance.
+    Comparisons with baselines, ablations and interpretability analyses are reported in
+    the <a href="https://doi.org/10.3389/fgene.2026.1863100" rel="noopener">article</a>.
   </div>
 
   <NextSteps

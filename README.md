@@ -7,11 +7,6 @@ for single-cell RNA-seq latent representation learning.
 Deployed on GitHub Pages at
 <https://peterponyu.github.io/gahib-site/>.
 
-> **Pre-publication mode is the default.** The build excludes embargoed
-> result figures and the `/results` page renders a placeholder until the
-> paper is accepted. See `CONTRIBUTING.md` for the post-publication
-> unlock procedure.
-
 ## Tech stack
 
 - Next.js 14 (App Router) with `output: 'export'` (static export)
@@ -39,22 +34,6 @@ pnpm build
 The `prebuild` script runs `check-figures` and `check-mdx-refs`; the
 `postbuild` script runs `check-output`. All three must pass.
 
-## Pre-publication mode
-
-`NEXT_PUBLIC_PREPUB` controls the gate.
-
-- **`NEXT_PUBLIC_PREPUB=true`** (default): Results page hidden,
-  `robots.txt` disallows indexing, `<meta name="robots" content="noindex">`
-  injected, OG image pinned to `architecture.png`, only the 3 prepub
-  figures (`architecture.png`, `overview.png`, `dataset_taxonomy.png`)
-  are allowed in `public/figures/`. The `app/results/_content.mdx` file
-  is **never bundled** — webpack alias resolves `@/results-content` to
-  `_empty.mdx` instead.
-- **`NEXT_PUBLIC_PREPUB=false`** (post-acceptance): Results page renders
-  the full `_content.mdx`, indexing allowed, postpub figures unlocked.
-  Toggle by setting the repo Actions variable; do not commit
-  environment-specific defaults.
-
 ## URL configuration
 
 `basePath` and `assetPrefix` come from `NEXT_PUBLIC_BASE_PATH`. Default
@@ -76,10 +55,9 @@ NEXT_PUBLIC_BASE_PATH=/gahib pnpm build  # short subpath
 - `/data` — 53-dataset inventory, preprocessing notes, and dataset taxonomy
 - `/metrics` — 20 metric definitions plus paired-testing notes
 - `/methods` — benchmark families and method-track inventory
-- `/results` — gated; renders `ComingSoon` pre-publication and is linked
-   only as a gated footer/status route
+- `/results` — points to the article
 - `/code` — install + GitHub link
-- `/cite` — `@unpublished` BibTeX (copy-to-clipboard)
+- `/cite` — BibTeX of the article (copy-to-clipboard)
 - `/team` — author + lab badge
 
 ## Deploy

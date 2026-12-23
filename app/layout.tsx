@@ -14,10 +14,6 @@ export const viewport: Viewport = {
   themeColor: '#1d4ed8',
 };
 
-// OG/JSON-LD lockdown (Layer 6):
-// Pre-pub: pin og:image to architecture.png; og:title/description use project
-// name only (NOT the paper title); no ScholarlyArticle JSON-LD.
-// Post-pub: switch to paper-derived metadata in a single review-gated PR.
 export const metadata: Metadata = {
   metadataBase: new URL('https://peterponyu.github.io'),
   title: PREPUB ? 'GAHIB' : 'GAHIB — graph-attention VAE with hyperbolic geometry',

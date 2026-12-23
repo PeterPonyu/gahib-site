@@ -6,28 +6,27 @@ import { NextSteps, PageBody, PageHeader, SectionHeader } from '@/components/Pag
   title="Cite"
   summary={
     <>
-      If GAHIB is useful in your work, cite the manuscript or repository. The full article citation will replace this preview stub on journal acceptance.
+      If GAHIB is useful in your work, please cite the article.
     </>
   }
 >
-  <p className="text-sm leading-relaxed text-slate-700">
-    {'Current state: pre-publication citation metadata. Repository-level citation files are available now.'}
-  </p>
 </PageHeader>
 
 <PageBody>
   <SectionHeader
     eyebrow="BibTeX"
-    title="Current citation stub"
-    description="This entry is intentionally conservative until final publication metadata are available."
+    title="Article"
+    description="Frontiers in Genetics, volume 17, article 1863100, 2026."
   />
 
-<BibTeX entry={`@unpublished{fu2026gahib,
-  author = {Fu, Zeyu},
-  title  = {{GAHIB}: Graph-Attention Variational Autoencoder with Information Bottleneck and Hyperbolic Geometry for Single-Cell Latent Representation Learning},
-  note   = {Manuscript in preparation},
-  year   = {2026},
-  url    = {https://github.com/PeterPonyu/GAHIB}
+<BibTeX entry={`@article{fu2026gahib,
+  author  = {Fu, Zeyu and Fu, Jiawei and Wang, Xiaoxia and Liu, Yiyao and Ran, Tianfei},
+  title   = {{GAHIB}: graph attention {VAE} with a hyperbolic information bottleneck for biologically structured single-cell representations},
+  journal = {Frontiers in Genetics},
+  volume  = {17},
+  pages   = {1863100},
+  year    = {2026},
+  doi     = {10.3389/fgene.2026.1863100}
 }`} />
 
   <section className="my-8 rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
@@ -37,7 +36,7 @@ import { NextSteps, PageBody, PageHeader, SectionHeader } from '@/components/Pag
     </p>
     <div className="mt-4 flex flex-wrap gap-2" aria-label="Citation reference links">
       <a href="https://citation-file-format.github.io/" rel="noopener" className="inline-flex min-h-11 items-center rounded-md border border-slate-300 bg-white px-3 text-sm font-medium text-slate-800 no-underline transition hover:border-brand-400 hover:text-brand-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600">Citation File Format</a>
-      <a href="https://github.com/PeterPonyu/GAHIB-assets/blob/main/CITATION.cff" rel="noopener" className="inline-flex min-h-11 items-center rounded-md border border-slate-300 bg-white px-3 text-sm font-medium text-slate-800 no-underline transition hover:border-brand-400 hover:text-brand-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600">CITATION.cff</a>
+      <a href="https://github.com/PeterPonyu/GAHIB/blob/main/CITATION.cff" rel="noopener" className="inline-flex min-h-11 items-center rounded-md border border-slate-300 bg-white px-3 text-sm font-medium text-slate-800 no-underline transition hover:border-brand-400 hover:text-brand-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600">CITATION.cff</a>
     </div>
   </section>
 

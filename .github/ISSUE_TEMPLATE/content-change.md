@@ -14,8 +14,3 @@ URL on the deployed site (e.g., `/method/`):
 <!-- old → new -->
 
 ## Rationale
-
-## Confidentiality reminder
-
-Do not propose adding a figure not already on the postpub allowlist while
-the site is in pre-publication mode.

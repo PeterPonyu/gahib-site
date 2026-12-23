@@ -37,8 +37,7 @@ export default function HomePage() {
             entry-point.
           </JourneyCard>
           <JourneyCard number="06" title="Cite" href="/cite/" cta="Copy the BibTeX">
-            Pre-publication citation stub today; full <code className="rounded bg-slate-100 px-1 py-0.5">@article</code>{' '}
-            entry on acceptance.
+            The article in Frontiers in Genetics and its BibTeX entry.
           </JourneyCard>
         </div>
       </section>
