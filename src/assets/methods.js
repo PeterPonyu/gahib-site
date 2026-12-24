@@ -5,7 +5,7 @@
   function filter() {
     const words = q.value.toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
     for (const b of bodies) { let some = 0; for (const r of [...b.rows].slice(1)) { const on = (!pick.value || b.dataset.group === pick.value) && words.every((w) => text.get(r).includes(w)); r.hidden = !on; some += on; } b.hidden = !some; n += some; }
-    count.textContent = n === all ? '' : n ? `${n} of ${all} rows` : 'No method matches. Try fewer letters or another comparison.';
+    count.textContent = n === all ? '' : n ? `${n} of ${all} rows` : 'No match.';
   }
   q.addEventListener('input', filter); pick.addEventListener('change', filter);
 })();

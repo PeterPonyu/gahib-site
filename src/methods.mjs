@@ -17,10 +17,10 @@ export const PUBLISHED = {
   GAT: ['Graph attention networks', 'Veličković et al., ICLR 2018', '10.48550/arXiv.1710.10903'],
 };
 export const PLAIN = {
-  PCA: 'Principal component analysis, 10 components', ICA: 'Independent component analysis, 10 components', NMF: 'Non-negative matrix factorisation, 10 components', 'Trunc. SVD': 'Truncated singular value decomposition, 10 components', DiffusionMap: 'Nonlinear map built from random walks between cells, 10 components',
+  PCA: 'Principal component analysis, 10 components', ICA: 'Independent component analysis, 10 components', NMF: 'Non-negative matrix factorisation, 10 components', 'Trunc. SVD': 'Truncated singular value decomposition, 10 components', DiffusionMap: 'Diffusion map of the cell graph, 10 components',
   'GM-VAE (Eucl.)': 'VAE with a plain encoder and a Euclidean prior', 'GM-VAE (Poinc.)': 'VAE with a plain encoder and a Poincaré prior', 'GM-VAE (PGM)': 'VAE with a plain encoder and the PGM prior', 'GM-VAE (L-PGM)': 'VAE with a plain encoder and the PGM prior in its learnable form', 'GM-VAE (HW)': 'VAE with a plain encoder and the hyperbolic–Wasserstein prior',
-  'Base VAE': 'Plain encoder, no bottleneck, no hyperbolic distance', 'VAE + IB': 'Plain encoder with the bottleneck of two numbers', 'VAE + Hyp': 'Plain encoder with the hyperbolic distance', 'VAE + IB + Hyp': 'Plain encoder with bottleneck and hyperbolic distance',
-  MLP: 'Reads every cell alone', Transformer: 'Multi-head self-attention, without the graph',
+  'Base VAE': 'Plain encoder, no bottleneck, no hyperbolic distance', 'VAE + IB': 'Plain encoder with the two-dimensional bottleneck', 'VAE + Hyp': 'Plain encoder with the hyperbolic distance', 'VAE + IB + Hyp': 'Plain encoder with bottleneck and hyperbolic distance',
+  MLP: 'Fully connected layers, without the graph', Transformer: 'Multi-head self-attention, without the graph',
   GCN: 'Graph convolution with fixed weights', GraphSAGE: 'Samples and aggregates neighbours', Cheb: 'Graph convolution with Chebyshev polynomials', TAG: 'Topology-adaptive graph convolution', GraphTransformer: 'Transformer attention along the graph',
 };
 /* name in the shared index of the neighbouring sites */
@@ -29,11 +29,11 @@ export const INDEX = { CellBLAST: 'Cell BLAST', 'β-VAE': 'Beta-VAE', Cheb: 'Che
 /* the seven comparisons: which parts of the model are exchanged (on) or missing (off), and where the result stands.
    Parts: g neighbour graph, e encoder, z code, p prior and KL term, b bottleneck with the hyperbolic distance, d decoder. */
 export const COMPARISONS = [
-  { id: 'deep', at: 'deep', on: 'gezpbd', off: '', short: 'Another deep model', question: 'Does GAHIB do better than other deep models?' },
-  { id: 'classical', at: 'classical', on: 'gezpbd', off: '', short: 'A classical method', question: 'Is a deep model needed at all?' },
-  { id: 'geometric', at: 'priors', on: 'p', off: 'gb', short: 'A VAE with another prior', question: 'Would another geometry of the prior do the same?' },
-  { id: 'disentangling', at: 'disentangling', on: 'p', off: 'gb', short: 'A VAE with another penalty', question: 'Does it help to force the dimensions apart?' },
-  { id: 'ablation', at: 'ablation', on: 'gb', off: '', short: 'Parts left out', question: 'What does each part of GAHIB add?' },
-  { id: 'encoder', at: 'encoders', on: 'ge', off: '', short: 'Another encoder', question: 'Which encoder suits the loss best?' },
-  { id: 'graph', at: 'graph', on: 'g', off: '', short: 'Another graph operator', question: 'How should cells pass information along the graph?' },
+  { id: 'deep', at: 'deep', on: 'gezpbd', off: '', short: 'Deep models', question: 'Deep models' },
+  { id: 'classical', at: 'classical', on: 'gezpbd', off: '', short: 'Classical methods', question: 'Classical methods' },
+  { id: 'geometric', at: 'priors', on: 'p', off: 'gb', short: 'Geometric priors', question: 'Geometric priors' },
+  { id: 'disentangling', at: 'disentangling', on: 'p', off: 'gb', short: 'Disentanglement penalties', question: 'Disentanglement penalties' },
+  { id: 'ablation', at: 'ablation', on: 'gb', off: '', short: 'Ablation', question: 'Ablation of the components' },
+  { id: 'encoder', at: 'encoders', on: 'ge', off: '', short: 'Encoders', question: 'Encoders' },
+  { id: 'graph', at: 'graph', on: 'g', off: '', short: 'Graph operators', question: 'Graph operators' },
 ];

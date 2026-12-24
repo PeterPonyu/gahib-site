@@ -77,7 +77,7 @@ for (const d of datasetDomains) must(d.categories.reduce((n, c) => n + c.dataset
 const lines = [...data.matchAll(/<tr(?: data-acc="([^"]+)")?><td class="is-id">([\s\S]*?)<\/tr>/g)].map((m) => ({ acc: m[1], text: m[2].replace(/<wbr>/g, '') }));
 must(lines.length === sets.length, 'data', `shows ${lines.length} data sets, not ${sets.length}`);
 for (const s of sets) must(lines.some((l) => l.acc === s.acc && l.text.includes(`<code>${s.id}</code>`) && (!s.acc || l.text.includes(`acc=${s.acc}"`)) && s.pubmed.every((p) => l.text.includes(`/${p}/`))), 'data', `the row of ${s.id} is missing or has a wrong link`);
-const scores = metricGroups.flatMap((g) => g.metrics), drawn = (metrics.match(/<td class="gl"/g) ?? []).length + (metrics.match(/two scores: UMAP and t-SNE/g) ?? []).length;
+const scores = metricGroups.flatMap((g) => g.metrics), drawn = (metrics.match(/<td class="gl"/g) ?? []).length + (metrics.match(/for UMAP and t-SNE/g) ?? []).length;
 must(drawn === scores.length && metricGroups.every((g) => g.count === g.metrics.length), 'metrics', `shows ${drawn} scores, not ${scores.length}`);
 console.log(`${pages.length} pages, ${values} values of the article, ${sets.length} data sets, ${accessions.length} GEO series, ${scores.length} metrics`);
 if (faults.length) { console.error(faults.map((x) => `- ${x}`).join('\n')); console.error(`${faults.length} fault(s)`); process.exit(1); }

@@ -26,7 +26,7 @@ export function hierarchy() {
   const rows = Object.entries(article.hierarchy.rows).map(([name, v]) => ({ name, v })), mean = rows.pop(), num = (x) => parseFloat(x), lo = -0.15, hi = 0.75, at = (x) => pc((x - lo) / (hi - lo));
   rows.sort((a, b) => num(b.v[2]) - num(a.v[2]));
   const tr = ({ name, v }, last) => { const x = num(v[2]), [a, b] = [Math.min(0, x), Math.max(0, x)], stars = v[2].match(/\*+/)?.[0] ?? ''; return `<tr${last ? ' class="is-mean"' : ''}><th scope="row">${last ? 'Mean' : name}</th><td class="is-bar"><span>${v[2].replace(/\*+/, '').replace('-', '−')}<small>${stars}</small></span><i style="--z:${at(0)};--a:${at(a)};--w:${pc((b - a) / (hi - lo))}"></i></td><td class="f-num" data-l="attention">${v[0]}</td><td class="f-num" data-l="distance">${v[1]}</td><td class="f-num" data-l="markers">${v[3]}</td><td class="f-num" data-l="GO terms">${v[4]}</td></tr>`; };
-  return `<div class="f-tablebox" tabindex="0" role="region" aria-label="Table 10 of the article"><table class="rows is-hier"><thead><tr><th scope="col">Data set</th><th scope="col">Rank correlation of the order</th><th scope="col">Attention inside the cluster</th><th scope="col">Mean distance from the origin</th><th scope="col">Marker genes found</th><th scope="col">Enriched GO terms</th></tr></thead><tbody>${rows.map((r) => tr(r)).join('')}${tr(mean, true)}</tbody></table></div>`;
+  return `<div class="f-tablebox" tabindex="0" role="region" aria-label="Table 10 of the article"><table class="rows is-hier"><thead><tr><th scope="col">Data set</th><th scope="col">Rank correlation</th><th scope="col">Attention within the cluster</th><th scope="col">Mean distance from the origin</th><th scope="col">Marker genes found</th><th scope="col">Enriched GO terms</th></tr></thead><tbody>${rows.map((r) => tr(r)).join('')}${tr(mean, true)}</tbody></table></div>`;
 }
 
 /** Section 7.4: range of the mean NMI while one setting changes. */
@@ -43,5 +43,5 @@ export function scatter() {
   return `<figure class="scatter"><p class="s-name" aria-hidden="true">Score of the latent space (LSE)</p><div class="s-plot"><div class="s-x" aria-hidden="true">${ticks(4, X, 'left')}</div><div class="s-y" aria-hidden="true">${ticks(3, Y, 'bottom')}</div>
 <ul>${rows.map((r) => { const x = get(r, 'NMI'), y = get(r, 'LSE'); return `<li class="is-${side[r.name] || 'e'}${r.name === 'GAHIB' ? ' is-own' : controls.has(r.name) ? ' is-control' : ''}" style="left:${pc(x / X)};bottom:${pc(y / Y)}"><b>${esc(r.name)}</b><span class="sr">: NMI ${x}, LSE ${y}</span></li>`; }).join('')}</ul></div>
 <p class="s-name is-x" aria-hidden="true">Agreement with the reference clusters (NMI)</p>
-<figcaption class="f-cap">Means over 53 data sets. Open circles are graph attention controls written for the comparison. Two of the six scores in <a class="f-link" href="${ARTICLE.href}">Table 2 of the article</a>.</figcaption></figure>`;
+<figcaption class="f-cap">Means over 53 data sets. Open circles: graph attention controls. <a class="f-link" href="${ARTICLE.href}">Table 2 of the article</a>.</figcaption></figure>`;
 }

@@ -25,7 +25,7 @@ const term = (x, y, s, w) => `<rect x="${x - w / 2}" y="${y - 15}" width="${w}" 
 const L = (name) => `<tspan class="it">L</tspan><tspan dy="4" class="low">${name}</tspan>`, it = (s) => `<tspan class="it">${s}</tspan>`;
 const line = (d) => `<path d="${d}" class="g-line" marker-end="url(#tip)"/>`;
 const tip = (id) => `<defs><marker id="${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z"/></marker></defs>`;
-const label = 'Diagram of the model. Counts and a neighbour graph enter a graph attention encoder, which gives ten numbers z per cell. A linear layer compresses them to two numbers and another brings them back to ten. Both sets of ten numbers are placed in hyperbolic space, where their distance is a term of the loss. One decoder reconstructs the counts from each of them.';
+const label = 'Diagram of the model. Counts and a neighbour graph enter a graph attention encoder, which gives a ten-dimensional code z per cell. A linear layer compresses it to two dimensions and another maps it back to ten. Both codes are mapped to hyperbolic space, where their distance is a term of the loss. One decoder reconstructs the counts from each of them.';
 
 export const wide = () => `<svg class="model is-wide" viewBox="0 0 1180 470" role="img" aria-label="${label}">${tip('tip')}
 ${word(2, 40, 'Counts', 'g-name')}${counts(2, 56, 13, 9, 11)}${word(2, 178, 'cells × 2,000 genes')}
@@ -40,7 +40,7 @@ ${step(466, 120, 2)}${strip(490, 108, 21, false, NUMBERS)}${word(478, 166, it('z
 <path d="M511 108L624 192V232L511 316zM645 192L758 108V316L645 232z" class="g-funnel"/>
 ${strip(624, 192, 21, false, [0.95, 0.5])}${strip(758, 108, 21, false, AGAIN)}
 ${step(634, 128, 3)}${word(634, 172, `${it('z')}′`, 'g-big', 'middle')}
-${line('M499 102V34H826V152H862')}${word(662, 24, `ten numbers, ${it('z')}`, '', 'middle')}
+${line('M499 102V34H826V152H862')}${word(662, 24, `latent code ${it('z')}`, '', 'middle')}
 ${line('M779 264H862')}
 ${step(883, 76, 5)}${word(906, 82, 'Decoder', 'g-name')}
 <rect x="869" y="100" width="118" height="226" rx="8" class="g-box"/>${word(928, 208, 'the same', '', 'middle')}${word(928, 230, 'for both', '', 'middle')}
@@ -58,7 +58,7 @@ ${word(212, 20, 'Neighbours', 'g-name')}${graph(212, 34)}${word(212, 152, '15 ne
 ${line('M92 164V196')}${line('M280 164V196')}
 <rect x="20" y="204" width="332" height="136" rx="8" class="g-box"/>${step(44, 228, 1)}${word(66, 234, 'Graph attention', 'g-name')}
 ${[[58, 268, 2], [122, 260, 6], [186, 264, 1.2], [250, 260, 4], [314, 268, 2.4]].map(([x, y, w]) => `<path d="M${x} ${y}L186 316" class="g-attend" stroke-width="${w}"/><circle cx="${x}" cy="${y}" r="7.5" class="g-data"/>`).join('')}<circle cx="186" cy="316" r="12" class="g-code"/>
-${line('M186 340V384')}${step(44, 366, 2)}${word(66, 372, `${it('z')}, ten numbers`)}
+${line('M186 340V384')}${step(44, 366, 2)}${word(66, 372, `latent code ${it('z')}`)}
 ${strip(36, 392, 20, true, NUMBERS)}
 <path d="M36 412L116 480H156L236 412zM116 500L36 568H236L156 500z" class="g-funnel"/>${strip(116, 480, 20, true, [0.95, 0.5])}${strip(36, 568, 20, true, AGAIN)}
 ${step(66, 490, 3)}${word(84, 496, `${it('z')}′`, 'g-big')}
@@ -73,8 +73,8 @@ ${term(60, 978, 'KL', 48)}${word(94, 984, `${it('z')} stays near a normal distri
 /** The length of a circle of radius r on a flat plane and on the hyperbolic plane. */
 export function room() {
   const W = 430, H = 270, l = 46, b = 40, X = (r) => l + r / 5 * (W - l - 12), Y = (c) => H - b - c / 480 * (H - b - 12), p = (f) => Array.from({ length: 41 }, (_, k) => `${k ? 'L' : 'M'}${X(k / 8).toFixed(1)} ${Y(f(k / 8)).toFixed(1)}`).join('');
-  return `<svg class="room" viewBox="0 0 ${W} ${H}" role="img" aria-label="Length of a circle against its radius. On a flat plane it grows in proportion to the radius and reaches 31 at radius 5; on the hyperbolic plane it grows exponentially and reaches 466.">
+  return `<svg class="room" viewBox="0 0 ${W} ${H}" role="img" aria-label="Length of a circle against its radius. On a Euclidean plane it grows in proportion to the radius and reaches 31 at radius 5; on the hyperbolic plane it grows exponentially and reaches 466.">
 ${[100, 200, 300, 400].map((c) => `<path d="M${l} ${Y(c)}H${W - 12}" class="g-ring"/>${word(l - 8, Y(c) + 5, c, 'g-less', 'end')}`).join('')}${[1, 2, 3, 4, 5].map((r) => word(X(r), H - b + 20, r, 'g-less', 'middle')).join('')}
 <path d="M${l} 12V${H - b}H${W - 12}" class="g-axis"/><path d="${p((r) => 2 * Math.PI * r)}" class="g-flat"/><path d="${p((r) => 2 * Math.PI * Math.sinh(r))}" class="g-hyp"/>
-${word(X(4.05), Y(300), 'hyperbolic plane', 'g-name', 'end')}${word(X(4.05), Y(300) + 21, `2π sinh ${it('r')}`, '', 'end')}${word(X(4.96), Y(48), `flat plane, 2π${it('r')}`, '', 'end')}${word(W - 12, H - 2, `radius ${it('r')}`, 'g-less', 'end')}</svg>`;
+${word(X(4.05), Y(300), 'hyperbolic plane', 'g-name', 'end')}${word(X(4.05), Y(300) + 21, `2π sinh ${it('r')}`, '', 'end')}${word(X(4.96), Y(48), `Euclidean plane, 2π${it('r')}`, '', 'end')}${word(W - 12, H - 2, `radius ${it('r')}`, 'g-less', 'end')}</svg>`;
 }
