@@ -13,7 +13,7 @@ export const REPOSITORY = 'https://github.com/PeterPonyu/GAHIB';
 export const PACKAGE = 'https://pypi.org/project/gahib/';
 
 export const NAV = [
-  ['/method/', 'How it works', 'methods'],
+  ['/method/', 'Method', 'methods'],
   ['/results/', 'Results', 'choice'],
   ['/methods/', 'Compared methods', 'methods'],
   ['/metrics/', 'Metrics', 'metrics'],
@@ -75,7 +75,7 @@ ${body.trim()}
 <a href="${REPOSITORY}">Code on GitHub</a>
 <a href="${ARTICLE.href}">doi:${ARTICLE.doi}</a>
 <a href="${u('/code/#licences')}">Licences</a>
-<a href="${u('/earlier/')}">Earlier version of this site</a>
+<a href="${u('/earlier/')}">Earlier version</a>
 </div></footer>
 ${scripts.map((s) => `<script src="${s.startsWith('/assets/chain/') ? s : tag(s)}" defer></script>\n`).join('')}<script src="/assets/chain/chain.js" defer></script>
 </body>
@@ -92,5 +92,5 @@ export const forward = ({ to, name }) => `<!doctype html>
 <meta http-equiv="refresh" content="0; url=${u(to)}">
 <link rel="icon" href="${u('/favicon.svg')}" type="image/svg+xml">
 <link rel="stylesheet" href="${u('/assets/family.css')}">
-</head><body class="f-page"><main class="f-wrap f-section"><h1>This page has moved</h1><p class="f-lead">It is now part of <a href="${u(to)}">${esc(name)}</a>.</p></main></body></html>
+</head><body class="f-page"><main class="f-wrap f-section"><h1>Page moved</h1><p class="f-lead">See <a href="${u(to)}">${esc(name)}</a>.</p></main></body></html>
 `;

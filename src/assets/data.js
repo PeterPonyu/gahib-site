@@ -10,7 +10,7 @@
       for (const r of [...b.rows].slice(1)) { const on = open && words.every((w) => text.get(r).includes(w)); r.hidden = !on; if (on) { some++; if (r.dataset.acc) keys.add(r.dataset.acc); } }
       b.hidden = !some; n += some;
     }
-    count.textContent = n === all ? `All ${all} data sets` : n ? `${n} of ${all} data sets` : 'No data set matches. Try fewer letters or another group.';
+    count.textContent = n === all ? `All ${all} data sets` : n ? `${n} of ${all} data sets` : 'No match.';
     if (plate.show) plate.show(n === all ? undefined : [...keys]);
   }
   const set = (d) => { domain = d; seg.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.domain === d))); };

@@ -24,7 +24,7 @@ model = GAHIB(
     beta=0.1,                          # KL term
 )
 model.fit(epochs=200, patience=30)
-Z = model.get_latent()                 # ten numbers per cell`;
+Z = model.get_latent()                 # 10 latent dimensions per cell`;
 
 export const ORDER = `
 from gahib.interpretation import run_interpretation

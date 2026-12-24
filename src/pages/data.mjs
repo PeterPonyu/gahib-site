@@ -20,11 +20,11 @@ export default {
 <table class="f-table sets" id="sets"><thead><tr><th scope="col">Study</th><th scope="col">Title in GEO</th><th scope="col">Name in the benchmark</th><th scope="col">Species</th><th scope="col">PubMed</th></tr></thead>
 ${groups.map((g) => `<tbody data-domain="${g.domain}" data-group="${esc(g.name)}"><tr class="g"><th scope="rowgroup" colspan="5">${esc(g.name)} <small>${g.domain.toLowerCase()}, ${g.sets.length === 1 ? '1 set' : `${g.sets.length} sets`}</small></th></tr>${g.sets.map(row).join('')}</tbody>`).join('\n')}
 </table>
-<p class="f-cap">The groups and names are those of the article; title, species and PubMed numbers are those of the GEO records. One study can provide several sets.</p>
+<p class="f-cap">Groups and names as in the article; titles, species and PubMed numbers as in GEO.</p>
 </div>
 <section class="f-section"><div class="f-wrap f-two is-even">
-<div class="f-text"><h2>How they were prepared</h2><ol class="plain"><li>Counts scaled to 10,000 per cell, then log(1&nbsp;+&nbsp;x)</li><li>2,000 most variable genes</li><li>At most 3,000 cells, drawn with seed 42; the full sets have 2,531 to 957,975</li><li>Reference clusters: Leiden at resolution 1.0</li><li>One graph of 15 nearest neighbours and one split into training and validation cells for all methods</li></ol></div>
-<div class="f-text"><h2>What is known about the cells</h2><p>In three sets the cells are annotated with types or lineages: muscle and T cells of PanSci (GSE247719) and the developing lung. Three more have substitutes such as a trajectory. For the other 47 the article uses Leiden clusters of the same data as reference.</p>
-<p>This site holds no expression data. Please get the data from GEO or the scDHMap repository and cite the original studies. <a href="https://github.com/PeterPonyu/GAHIB">The code repository</a> has the scripts that prepare the sets for the ${paper()}.</p></div>
+<div class="f-text"><h2>Preprocessing</h2><ol class="plain"><li>Counts scaled to 10,000 per cell, then log(1&nbsp;+&nbsp;x)</li><li>2,000 most variable genes</li><li>At most 3,000 cells, drawn with seed 42; the full sets have 2,531 to 957,975</li><li>Reference clusters: Leiden at resolution 1.0</li><li>One graph of 15 nearest neighbours and one split into training and validation cells for all methods</li></ol></div>
+<div class="f-text"><h2>Reference labels</h2><p>Three sets have annotated types or lineages: muscle and T cells of PanSci (GSE247719) and the developing lung. Three use related labels such as a trajectory, the other 47 Leiden clusters.</p>
+<p>The data are available from GEO and the scDHMap repository; please cite the original studies. Preparation scripts are in the <a href="https://github.com/PeterPonyu/GAHIB">code repository</a>.</p></div>
 </div></section>`,
 };
