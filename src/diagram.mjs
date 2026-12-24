@@ -76,5 +76,5 @@ export function room() {
   return `<svg class="room" viewBox="0 0 ${W} ${H}" role="img" aria-label="Length of a circle against its radius. On a Euclidean plane it grows in proportion to the radius and reaches 31 at radius 5; on the hyperbolic plane it grows exponentially and reaches 466.">
 ${[100, 200, 300, 400].map((c) => `<path d="M${l} ${Y(c)}H${W - 12}" class="g-ring"/>${word(l - 8, Y(c) + 5, c, 'g-less', 'end')}`).join('')}${[1, 2, 3, 4, 5].map((r) => word(X(r), H - b + 20, r, 'g-less', 'middle')).join('')}
 <path d="M${l} 12V${H - b}H${W - 12}" class="g-axis"/><path d="${p((r) => 2 * Math.PI * r)}" class="g-flat"/><path d="${p((r) => 2 * Math.PI * Math.sinh(r))}" class="g-hyp"/>
-${word(X(4.05), Y(300), 'hyperbolic plane', 'g-name', 'end')}${word(X(4.05), Y(300) + 21, `2π sinh ${it('r')}`, '', 'end')}${word(X(4.96), Y(48), `Euclidean plane, 2π${it('r')}`, '', 'end')}${word(W - 12, H - 2, `radius ${it('r')}`, 'g-less', 'end')}</svg>`;
+${word(X(4.05), Y(300), 'hyperbolic', 'g-name', 'end')}${word(X(4.05), Y(300) + 21, `2π sinh ${it('r')}`, '', 'end')}${word(X(4.96), Y(47), `Euclidean, 2π${it('r')}`, '', 'end')}${word(W - 12, H - 2, `radius ${it('r')}`, 'g-less', 'end')}</svg>`;
 }
