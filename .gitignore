@@ -1,0 +1,16 @@
+# the built site
+/out/
+
+# left over from the framework used until December 2026
+/node_modules
+/.next/
+next-env.d.ts
+
+# misc
+.DS_Store
+Thumbs.db
+*.log
+.env*
+*.pem
+.vscode/
+.idea/
